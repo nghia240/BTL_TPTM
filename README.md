@@ -84,4 +84,3 @@ dB                         = 20 × log₁₀(V) + CALIBRATION_OFFSET
 
 ---
 
-*Phiên bản: 1.0.0 | Năm: 2025*
